@@ -349,6 +349,15 @@
       ]
     },
     {
+      "name": "juicy-potato-32",
+      "dest_dir": "potato_priv_escs",
+      "type": "release",
+      "repo": "ivanitlearning/Juicy-Potato-x86",
+      "assets": [
+        "^Juicy\\.Potato\\.x86\\.exe$"
+      ]
+    },
+    {
       "name": "sigmapotato",
       "dest_dir": "potato_priv_escs",
       "type": "release",
