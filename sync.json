@@ -345,10 +345,6 @@
       "type": "release",
       "repo": "antonioCoco/JuicyPotatoNG",
       "assets": [
-        "^JuicyPotatoNG\\.zip$"
-      ],
-      "extract": true,
-      "extract_keep": [
         "^JuicyPotatoNG\\.exe$"
       ]
     },
